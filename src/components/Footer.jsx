@@ -1,5 +1,5 @@
 import DoodleCrewFooter from './ui/doodle-crew-footer'
-import ppImg from '../assets/pp.jpg'
+import avatarHead from '../assets/avatar-head.png'
 import { EMAIL, SOCIALS } from '../data/site'
 
 const CREW = [
@@ -17,7 +17,7 @@ export default function Footer() {
       preset="sunny"
       wordmark="TAMAM"
       brand="tamamfb"
-      logo={<img src={ppImg} alt="" />}
+      logo={<img src={avatarHead} alt="" style={{ background: '#CDEFFF' }} />}
       blurb="CS student at ITS. I build things with models, data, and the software around them."
       tagline="Data in, ideas out. Let's make something together."
       crew={CREW}

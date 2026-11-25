@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import ppImg from '../assets/pp.jpg'
+import avatarHead from '../assets/avatar-head.png'
 import { DoodleIcon, Squiggle } from './doodle/art'
 import { groundPath } from './doodle/geometry'
 import { EMAIL } from '../data/site'
@@ -14,10 +14,10 @@ const LINKS = [
 export function Avatar({ size = 44, className = '' }) {
   return (
     <span
-      className={'inline-block shrink-0 rounded-full overflow-hidden border-[2.5px] border-ink bg-sun -rotate-6 ' + className}
+      className={'inline-block shrink-0 rounded-full overflow-hidden border-[2.5px] border-ink bg-sky -rotate-6 ' + className}
       style={{ width: size, height: size }}
     >
-      <img src={ppImg} alt="" className="w-full h-full object-cover" />
+      <img src={avatarHead} alt="" className="w-full h-full object-cover" />
     </span>
   )
 }

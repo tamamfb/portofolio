@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 22 176 176" width="1024" height="1024">
+<defs>
+  <pattern id="h" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+    <line x1="0" y1="0" x2="0" y2="4" stroke="#141414" stroke-width="1.1"/>
+  </pattern>
+  <clipPath id="hc"><path fill="#FFF3C4" d="M64 95 C59.5 86 56.5 76 58.5 67 L51 65 C57 56 65 49 74 44.5 C84 38 98 35 110 36.5 L119 29 C120 34 121 38 122.5 40 C133.5 44 142.5 52 146.5 63 L154 66.5 C149 70 146.5 75 146.5 81.5 L149.5 92 C146 90 142.5 89.5 139 91 Q134 82 125 78.5 Q125.5 85 122.5 92 Q118 82 109 77 Q109.5 84 106.5 90.5 Q102 81 93 76 Q93.5 83 90.5 89 Q86 81 78 77 Q78.5 83 75.5 87.5 C71 86 67 89 64 95 Z"/></clipPath>
+  <style>
+    g.d{fill:#FFFBF0;stroke:#141414;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+    .n{fill:none} .k{fill:#141414} .o{fill:#FF9F1C} .y{fill:#FFD94A} .crust{fill:#F2C48D}
+    .thin{stroke-width:1.5} .glint{fill:#FFFBF0;stroke:none} .shadow{fill:#141414;stroke:none;opacity:.14}
+    .blush{fill:#FF9FB0;stroke:none;opacity:.7} .hatch{fill:url(#h);stroke:none}
+  </style>
+</defs>
+<g class="d">
+
+  <ellipse class="shadow" cx="100" cy="185" rx="50" ry="5"/>
+  <path class="o" d="M80 176 L72 186 L93 186 L90 176 Z"/>
+  <path class="o" d="M110 176 L108 186 L129 186 L121 176 Z"/>
+  <path class="y" d="M100 46 C76 44.5 62 62 61 86 C60 100 50.5 116 51 138 C52 166 74 180.5 101 180 C128 181 150.5 167 150 139 C151 117 141 101 140 86 C139 61 124 46.5 100 46 Z"/>
+  <path class="hatch" d="M134 72 C146 94 150 120 146 146 C142 164 128 176 112 179 C130 168 140 148 140 124 C140 104 138 88 134 72 Z"/>
+
+  <path class="k" d="M62 98 C58 92 59 84 64 80 L70 85 C67 88 66 93 68 97 C66 97 64 98 62 98 Z"/>
+  <path class="k" d="M139 98 C143.5 92 143 84 138 79 L131.5 84 C134 87.5 135 93 133 97 C135 97 137 98 139 98 Z"/>
+  <path fill="#FFF3C4" d="M64 95 C59.5 86 56.5 76 58.5 67 L51 65 C57 56 65 49 74 44.5 C84 38 98 35 110 36.5 L119 29 C120 34 121 38 122.5 40 C133.5 44 142.5 52 146.5 63 L154 66.5 C149 70 146.5 75 146.5 81.5 L149.5 92 C146 90 142.5 89.5 139 91 Q134 82 125 78.5 Q125.5 85 122.5 92 Q118 82 109 77 Q109.5 84 106.5 90.5 Q102 81 93 76 Q93.5 83 90.5 89 Q86 81 78 77 Q78.5 83 75.5 87.5 C71 86 67 89 64 95 Z"/>
+  <g clip-path="url(#hc)"><path class="hatch" d="M118 30 C130 48 135 68 133 95 L170 95 L170 20 Z"/></g>
+  <path class="n" d="M64 95 C59.5 86 56.5 76 58.5 67 L51 65 C57 56 65 49 74 44.5 C84 38 98 35 110 36.5 L119 29 C120 34 121 38 122.5 40 C133.5 44 142.5 52 146.5 63 L154 66.5 C149 70 146.5 75 146.5 81.5 L149.5 92 C146 90 142.5 89.5 139 91 Q134 82 125 78.5 Q125.5 85 122.5 92 Q118 82 109 77 Q109.5 84 106.5 90.5 Q102 81 93 76 Q93.5 83 90.5 89 Q86 81 78 77 Q78.5 83 75.5 87.5 C71 86 67 89 64 95 Z"/>
+  <path class="n thin" d="M66 70 C80 54 100 48 119 52 M75 75 C89 62 107 58 126 64 M100 43 C111 42 122 46 131 53"/>
+
+  <path class="n thin" d="M80 93 C83 90.5 88 90 92 91.5 M110 90.5 C114 89 119 89.5 122 92"/>
+  <circle class="k" cx="86.5" cy="102.5" r="4.4"/><circle class="glint" cx="88" cy="100.7" r="1.4"/>
+  <circle class="k" cx="115.5" cy="101.5" r="4.4"/><circle class="glint" cx="117" cy="99.7" r="1.4"/>
+  <path class="o" d="M82 117 C81 107 122 106 123 116 C124 126 83 128 82 117 Z"/>
+  <path class="n" d="M85 118 C96 120 110 119.5 120 117"/>
+  <path class="n thin" d="M66 112 l4 -2 M69 114 l4 -2 M134 109 l3 -2 M137 111 l3 -2"/>
+
+  <g transform="rotate(-7 100 150)">
+    <rect x="73" y="131" width="54" height="35" rx="4.5"/>
+    <path class="n thin" d="M77 160 l4 -4 M77 155 l4 -4"/>
+    <path class="n" d="M90 142.5 l-5.5 5.5 l5.5 5.5 M110 142.5 l5.5 5.5 l-5.5 5.5"/>
+    <path class="n" stroke="#E8402A" stroke-width="2.6" d="M102.5 141 l-5 15"/>
+  </g>
+  <path class="y" d="M60 114 C50 123 50 142 64 149 C70 152 77 150 78 144 C79 138 73 135 70 131 C67 126 66 119 60 114 Z"/>
+  <path class="y" d="M141 113 C151 122 151 141 137 148 C131 151 124 149 123 143 C122 137 128 134 131 130 C134 125 135 118 141 113 Z"/>
+  <path class="hatch" d="M143 120 C148 130 146 142 137 147 C141 138 142 128 140 118 Z"/>
+</g>
+</svg>
