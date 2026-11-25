@@ -440,5 +440,30 @@
     "githubLink": null,
     "featured": false,
     "date": "2026-11-16"
+  },
+  {
+    "id": 21,
+    "title": "FlowForge: Workflow Automation Platform",
+    "description": "A self-hosted workflow engine in the spirit of n8n: build automations as a visual DAG, run them on demand, on a schedule or by webhook, and watch every step live.",
+    "fullDescription": "FlowForge lets a team build automations as a graph of steps (HTTP calls, scripts, delays, branches and Telegram messages) in a drag-and-drop editor, then run them manually, on a cron schedule or from a webhook. The backend is FastAPI, shipped as one Docker image that runs three processes: a stateless API server, an arq worker that executes the DAG with independent steps in parallel, and a singleton scheduler. Each step has its own timeout and retries with exponential backoff and jitter, and the untaken side of a branch is marked skipped. Progress streams to the browser over a WebSocket that sends a snapshot from Postgres first and then live updates from Redis pub/sub, so a viewer joining mid-run misses nothing. It is multi-tenant with JWT auth and Admin/Editor/Viewer roles, keeps every workflow edit as an immutable version with rollback, and stores execution logs in a month-partitioned Postgres table. A natural-language builder turns a plain description into a workflow, and the LLM output goes through the same DAG validator as hand-built workflows before anything runs. The React + TypeScript frontend uses React Flow for the editor and patches the TanStack Query cache straight from the WebSocket.",
+    "imageFolder": "flowforge",
+    "image": null,
+    "category": "Web App",
+    "technologies": ["FastAPI", "PostgreSQL", "Redis", "arq", "WebSocket", "React", "TypeScript", "React Flow", "TanStack Query", "Docker", "LLM API"],
+    "features": [
+      "Visual DAG editor (React Flow) with HTTP, script, delay, branch and Telegram steps",
+      "Parallel DAG execution with per-step timeouts, retries with backoff and jitter, and branch skip propagation",
+      "Manual, cron-scheduled and webhook triggers",
+      "Live run view over WebSocket: Postgres snapshot first, then Redis pub/sub deltas",
+      "Multi-tenant with JWT auth, Admin/Editor/Viewer roles and tenant isolation in the repository layer",
+      "Immutable workflow versions with one-click rollback",
+      "Natural-language workflow builder; LLM output passes the same DAG validator before it runs",
+      "Month-partitioned execution log table, per-tenant rate limiting and a security hardening pass",
+      "176 backend tests, CI on GitHub Actions, full stack via docker-compose"
+    ],
+    "liveLink": null,
+    "githubLink": "https://github.com/tamamfb/FlowForge-BE",
+    "featured": true,
+    "date": "2026-07-15"
   }
 ]
