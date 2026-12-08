@@ -465,5 +465,27 @@
     "githubLink": "https://github.com/tamamfb/FlowForge-BE",
     "featured": true,
     "date": "2026-07-15"
+  },
+  {
+    "id": 22,
+    "title": "VectorPulse: Real-Time Recommender & Live 2D UMAP",
+    "description": "Sub-5ms server-side recommendation engine over 1,000,000+ items with Two-Tower ONNX retrieval, LinUCB contextual bandits, and a 60 FPS WebGL2 live UMAP explorer.",
+    "fullDescription": "VectorPulse is an end-to-end, domain-agnostic recommendation engine that adapts to every user interaction across 1,000,000+ items in 2.08 ms P50 (2.75 ms P99) on CPU without online model retraining. A PyTorch Two-Tower model trained with in-batch InfoNCE + LogQ correction is exported to ONNX to compute live session embeddings in 0.16 ms, while a Parametric UMAP ONNX projector maps the shifting user state into 2D coordinates in 0.04 ms. Retrieval runs over a dual ANN router supporting memory-mapped FAISS (IVF2048,SQ8 at 130.7 MB and 98.2% Recall@100) and hot-swappable Qdrant over gRPC, followed by online LinUCB and Thompson Sampling contextual bandit re-ranking with O(d^2) Sherman-Morrison updates persisted in Redis. The React + TypeScript + Deck.gl WebGL2 frontend streams 1,000,000 2D coordinates from a single 8.58 MB binary buffer at 60 FPS, allowing users to watch their taste vector and trajectory glide live across Music (1M Spotify tracks), arXiv ML Papers (100K), and TMDB Movies (50K) on one unified serving engine.",
+    "imageFolder": "vectorpulse",
+    "image": null,
+    "category": "AI",
+    "technologies": ["PyTorch", "ONNX Runtime", "FastAPI", "FAISS", "Qdrant", "Redis", "React", "TypeScript", "Deck.gl", "Docker"],
+    "features": [
+      "Real-time Two-Tower ONNX User Tower (InfoNCE + LogQ) adapting in 0.16 ms P50 on CPU without retraining",
+      "Dual ANN retrieval router supporting FAISS IVF2048,SQ8 (1.12 ms P50, 98.2% Recall@100) and Qdrant gRPC",
+      "Online LinUCB & Thompson Sampling contextual bandit re-ranking with O(d^2) Sherman-Morrison updates in Redis",
+      "60 FPS Deck.gl WebGL2 UMAP explorer streaming 1,000,000 coordinates from an 8.58 MB binary buffer",
+      "Pluggable DomainPack architecture serving 1M Spotify tracks, 100K ML arXiv papers, and 50K TMDB movies",
+      "2.2x higher offline NDCG@10 over standard InfoNCE and 81.86% mean simulated CTR with live exploration"
+    ],
+    "liveLink": null,
+    "githubLink": "https://github.com/tamamfb/Realtime-recommender-live-umap",
+    "featured": true,
+    "date": "2026-12-08"
   }
 ]
